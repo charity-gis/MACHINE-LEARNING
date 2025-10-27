@@ -1,0 +1,6 @@
+.env 
+kaggle.json
+*.zip
+*.csv
+node_modules
+.DS_Store
